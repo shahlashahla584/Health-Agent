@@ -1,0 +1,15 @@
+[project]
+name = "smart-chotbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai-agents>=0.2.3",
+]
+
+[tool.uv.workspace]
+members = [
+    "simple agent",
+]
